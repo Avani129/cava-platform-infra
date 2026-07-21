@@ -3,12 +3,12 @@
 
 
 output "platform_repo_url" {
-  description = "CodeCommit Platform Repository URL"
+  description = "GitHub Platform GitOps Repository URL"
   value       = local.platform_repo_url
 }
 
 output "workload_repo_url" {
-  description = "CodeCommit Workload Repository URL"
+  description = "GitHub Workload GitOps Repository URL"
   value       = local.workload_repo_url
 }
 
